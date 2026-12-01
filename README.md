@@ -1,6 +1,6 @@
  <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020024,40:090979,75:00D4FF,100:7B2FF7&height=230&section=header&text=Mohammad%20ARHAM&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=AI%2FML%20ENGINEER%20%7C%20INTELLIGENT%20SYSTEMS%20DEVELOPER&descSize=15&descAlignY=58&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020024,40:090979,75:00D4FF,100:7B2FF7&height=230&section=header&text=MOHAMMAD%20ARHAM&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=AI%2FML%20ENGINEER%20%7C%20INTELLIGENT%20SYSTEMS%20DEVELOPER&descSize=15&descAlignY=58&animation=fadeIn" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=900&color=00E5FF&center=true&vCenter=true&width=750&lines=Artificial+Intelligence+%26+Machine+Learning;Building+Intelligent+AI+Applications;NLP+%7C+RAG+%7C+Generative+AI;Developing+Personal+AI+Agents;Turning+Ideas+Into+Intelligent+Solutions" />
 
