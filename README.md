@@ -1,15 +1,15 @@
  <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020024,40:090979,75:00D4FF,100:7B2FF7&height=230&section=header&text=MUHAMMAD%20ARHAM&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=AI%2FML%20ENGINEER%20%7C%20INTELLIGENT%20SYSTEMS%20DEVELOPER&descSize=15&descAlignY=58&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020024,40:090979,75:00D4FF,100:7B2FF7&height=230&section=header&text=mohammad%20ARHAM&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=AI%2FML%20ENGINEER%20%7C%20INTELLIGENT%20SYSTEMS%20DEVELOPER&descSize=15&descAlignY=58&animation=fadeIn" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=900&color=00E5FF&center=true&vCenter=true&width=750&lines=Artificial+Intelligence+%26+Machine+Learning;Building+Intelligent+AI+Applications;NLP+%7C+RAG+%7C+Generative+AI;Developing+Personal+AI+Agents;Turning+Ideas+Into+Intelligent+Solutions" />
 
 <br/>
 
-<a href="https://github.com/MuhammadArham27">
-<img src="https://img.shields.io/badge/GitHub-MuhammadArham27-00D4FF?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://github.com/mohammadArham27">
+<img src="https://img.shields.io/badge/GitHub-mohammadArham27-00D4FF?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-<img src="https://komarev.com/ghpvc/?username=MuhammadArham27&style=for-the-badge&color=7B2FF7&label=PROFILE+VISITORS"/>
+<img src="https://komarev.com/ghpvc/?username=mohammadArham27&style=for-the-badge&color=7B2FF7&label=PROFILE+VISITORS"/>
 
 <br/><br/>
 
@@ -123,7 +123,7 @@ An ML-based product analytics system combining recommendation and prediction cap
 
 **Stack:** Python · Scikit-learn · Pandas · NumPy
 
-[<img src="https://img.shields.io/badge/VIEW%20PROJECT-00D4FF?style=for-the-badge&logo=github&logoColor=black"/>](https://github.com/MuhammadArham27/babbafly-ml-system)
+[<img src="https://img.shields.io/badge/VIEW%20PROJECT-00D4FF?style=for-the-badge&logo=github&logoColor=black"/>](https://github.com/mohammadArham27/babbafly-ml-system)
 
 </td>
 </tr>
@@ -179,7 +179,7 @@ A productivity project designed to combine task planning and focused work sessio
 
 **Stack:** Python · Application Development
 
-[<img src="https://img.shields.io/badge/VIEW%20PROJECT-00D4FF?style=for-the-badge&logo=github&logoColor=black"/>](https://github.com/MuhammadArham27/Daily-Planner-and-Pomodoro-Timer)
+[<img src="https://img.shields.io/badge/VIEW%20PROJECT-00D4FF?style=for-the-badge&logo=github&logoColor=black"/>](https://github.com/mohammadArham27/Daily-Planner-and-Pomodoro-Timer)
 
 </td>
 <td width="50%" valign="top">
@@ -192,7 +192,7 @@ A project in your portfolio focused on recruitment-related technology.
 
 **Stack:** Project-specific technologies to be documented.
 
-[<img src="https://img.shields.io/badge/VIEW%20PROJECT-00D4FF?style=for-the-badge&logo=github&logoColor=black"/>](https://github.com/MuhammadArham27/HireTrust)
+[<img src="https://img.shields.io/badge/VIEW%20PROJECT-00D4FF?style=for-the-badge&logo=github&logoColor=black"/>](https://github.com/mohammadArham27/HireTrust)
 
 </td>
 </tr>
@@ -204,13 +204,13 @@ A project in your portfolio focused on recruitment-related technology.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=MuhammadArham27&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00D4FF&icon_color=7B2FF7&text_color=FFFFFF&rank_icon=github" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mohammadArham27&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00D4FF&icon_color=7B2FF7&text_color=FFFFFF&rank_icon=github" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MuhammadArham27&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00D4FF&text_color=FFFFFF" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohammadArham27&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00D4FF&text_color=FFFFFF" />
 
 <br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=MuhammadArham27&theme=tokyonight&hide_border=true&background=050816&ring=00D4FF&fire=7B2FF7&currStreakLabel=00D4FF"/>
+<img width="70%" src="https://streak-stats.demolab.com?user=mohammadArham27&theme=tokyonight&hide_border=true&background=050816&ring=00D4FF&fire=7B2FF7&currStreakLabel=00D4FF"/>
 
 </div>
 
@@ -222,7 +222,7 @@ A project in your portfolio focused on recruitment-related technology.
 
 ### 🐍 WATCH MY CONTRIBUTIONS COME ALIVE
 
-<img src="https://raw.githubusercontent.com/MuhammadArham27/MuhammadArham27/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation"/>
+<img src="https://raw.githubusercontent.com/mohammadArham27/mohammadArham27/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation"/>
 
 </div>
 
@@ -259,7 +259,7 @@ A project in your portfolio focused on recruitment-related technology.
 
 <div align="center">
 
-<a href="https://github.com/MuhammadArham27">
+<a href="https://github.com/mohammadArham27">
 <img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github"/>
 </a>
 
