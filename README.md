@@ -116,7 +116,7 @@ Nine selected repositories showcasing my practical learning across AI, software 
 <p>A healthcare technology project designed to monitor vital health parameters and surface potential abnormalities.</p>
 <p><strong>Highlights:</strong> Health monitoring; alert workflows; wearable technology exploration.</p>
 <p><strong>Focus:</strong> Health monitoring · Wearable technology</p>
-<a href="https://github.com/MuhammadArham27/Wearable---HealthGuard"><img src="assets/badges/project-07.svg" alt="View Wearable HealthGuard repository" /></a>
+<a href="https://github.com/PENDHOTAPOORNITHA/Wearable-HealthGuard"><img src="assets/badges/project-07.svg" alt="View Wearable HealthGuard repository" /></a>
 </td>
 <td width="50%" valign="top">
 <h3>08 · Automatic Number Plate Recognition</h3>
