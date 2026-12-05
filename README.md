@@ -1,14 +1,17 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:312E81,35:7C3AED,65:DB2777,100:EA580C&amp;height=235&amp;section=header&amp;text=Mohammad%20Arham&amp;fontSize=52&amp;fontColor=FFFFFF&amp;fontAlignY=36&amp;desc=Computer%20Science%20%7C%20AI%20%26%20ML%20%7C%20Software%20Development&amp;descSize=16&amp;descAlignY=59&amp;animation=fadeIn" alt="Mohammad Arham — developer portfolio" />
+<img width="100%" src="assets/profile-banner.gif" alt="Mohammad Arham — aspiring AI/ML engineer and software developer" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=21&amp;duration=3000&amp;pause=1200&amp;color=A855F7&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Computer+Science+%26+Engineering+Student;Aspiring+AI%2FML+Engineer;Python+%7C+Java+%7C+Backend+Development;Learning+by+building+real-world+projects;Open+to+entry-level+opportunities" alt="Animated introduction: computer science student, aspiring AI/ML engineer, open to opportunities" />
+# Mohammad Arham
+
+**Computer Science & Engineering | Open to entry-level opportunities**
+
 
 **AI/ML Enthusiast &nbsp; • &nbsp; Aspiring Software Developer &nbsp; • &nbsp; Curious Problem Solver**
 
-<img src="https://img.shields.io/badge/Open%20to%20opportunities-059669?style=for-the-badge" alt="Open to opportunities" /> <a href="https://github.com/MuhammadArham27?tab=repositories"><img src="https://img.shields.io/badge/Explore%20repositories-7C3AED?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore repositories" /></a> <a href="https://github.com/MuhammadArham27?tab=followers"><img src="https://img.shields.io/badge/Follow%20my%20journey-DB2777?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Follow my journey" /></a>
+<img src="assets/badges/badge-01.svg" alt="Open to opportunities" /> <a href="https://github.com/MuhammadArham27?tab=repositories"><img src="assets/badges/badge-02.svg" alt="Explore repositories" /></a> <a href="https://github.com/MuhammadArham27?tab=followers"><img src="assets/badges/badge-03.svg" alt="Follow my journey" /></a>
 
-[About me](#about-me) · [Projects](#featured-projects) · [All repositories](#all-my-repositories) · [Skills](#technical-toolkit) · [Achievements](#education--achievements) · [Activity](#github-activity) · [Connect](#lets-connect)
+[About me](#about-me) · [Projects](#featured-projects) · [Project directory](#all-my-repositories) · [Skills](#technical-toolkit) · [Achievements](#education--achievements) · [Activity](#github-activity) · [Connect](#lets-connect)
 
 </div>
 
@@ -18,7 +21,7 @@
 
 Hi! I'm **Mohammad Arham**, a final-year Computer Science and Engineering student at **CMR College of Engineering and Technology, Hyderabad**. I'm passionate about artificial intelligence, machine learning and software development, and enjoy turning concepts into working applications.
 
-I believe the best way to understand technology is to build with it. My portfolio brings together projects in interview technology, product analytics, cybersecurity awareness, natural language processing, desktop automation and web development. These projects have helped me explore the entire development process, from understanding a problem to integrating models, building APIs and designing usable interfaces.
+I believe the best way to understand technology is to build with it. My portfolio brings together projects in interview technology, product analytics, defensive cybersecurity, natural language processing, computer vision, wearable health monitoring, AI-powered entertainment and web development. These projects have helped me explore the entire development process, from understanding a problem to integrating models, building APIs and designing usable interfaces.
 
 As a fresher, I'm looking forward to contributing to a development team, learning from experienced engineers and improving my technical and problem-solving skills through real-world work. I value clean code, continuous learning, practical experimentation and responsible use of AI.
 
@@ -41,107 +44,118 @@ class AspiringDeveloper:
 | 🔵 Backend development | Connecting applications, databases and ML models through reliable APIs. |
 | 🟠 Generative AI | Exploring how language models and AI assistants can support everyday tasks. |
 | 🟢 Software engineering | Writing maintainable code, improving reliability and learning good development practices. |
-| 🩷 Cybersecurity awareness | Exploring risk analysis and helping users understand online threats. |
+| 🩷 Cybersecurity | Exploring defensive tools, file inspection and online threat awareness. |
+| 🟡 Computer vision | Learning how images can be processed into useful information. |
+| 🟢 Health technology | Exploring practical applications of wearable monitoring. |
 
 ---
 
 ## Featured projects
 
-A selection of projects that reflect my hands-on experience across AI, machine learning, backend systems and application development.
+Nine selected repositories showcasing my practical learning across AI, software development, cybersecurity, computer vision and health technology. Each project links directly to its source repository.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 <h3>01 · HireTrust</h3>
 <p><strong>AI-assisted interview verification &amp; proctoring</strong></p>
-<p>An interview platform designed around candidate verification, live communication, session monitoring, scheduling and structured evaluations.</p>
-<p><strong>Highlights:</strong> Candidate and interviewer workflows; WebRTC video communication; database-backed interview records.</p>
+<p>Interview platform combining candidate verification, live communication, session monitoring and structured evaluation.</p>
+<p><strong>Highlights:</strong> Candidate and interviewer workflows; WebRTC communication; database-backed interview records.</p>
 <p><strong>Stack:</strong> JavaScript · Node.js · MongoDB · WebRTC</p>
-<a href="https://github.com/MuhammadArham27/HireTrust"><img src="https://img.shields.io/badge/View%20repository-7C3AED?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View repository" /></a>
+<a href="https://github.com/MuhammadArham27/HireTrust"><img src="assets/badges/project-01.svg" alt="View HireTrust repository" /></a>
 </td>
 <td width="50%" valign="top">
 <h3>02 · BabbaFly ML System</h3>
 <p><strong>Machine learning for product analytics</strong></p>
-<p>A machine learning service that integrates product price prediction and text-based category classification with an application-facing API.</p>
+<p>A prediction service for estimating product prices and classifying product categories from text.</p>
 <p><strong>Highlights:</strong> Model integration; prediction endpoints; product text processing.</p>
 <p><strong>Stack:</strong> Python · FastAPI · Scikit-learn · Pandas</p>
-<a href="https://github.com/MuhammadArham27/babbafly-ml-system"><img src="https://img.shields.io/badge/View%20repository-2563EB?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View repository" /></a>
+<a href="https://github.com/MuhammadArham27/babbafly-ml-system"><img src="assets/badges/project-02.svg" alt="View BabbaFly ML System repository" /></a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <h3>03 · ShieldScan</h3>
 <p><strong>URL risk analysis &amp; cybersecurity awareness</strong></p>
-<p>A web application that uses heuristic URL assessment, safety scoring and an AI assistant to explain potential online threats.</p>
+<p>A web application for heuristic URL assessment, safety scoring and AI-assisted cybersecurity guidance.</p>
 <p><strong>Highlights:</strong> Risk classification; scan history; Groq-powered ShieldBot.</p>
 <p><strong>Stack:</strong> Python · Flask · MongoDB · Groq</p>
-<a href="https://github.com/MuhammadArham27/shieldscan"><img src="https://img.shields.io/badge/View%20repository-EA580C?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View repository" /></a>
+<a href="https://github.com/MuhammadArham27/shieldscan"><img src="assets/badges/project-03.svg" alt="View ShieldScan repository" /></a>
 </td>
 <td width="50%" valign="top">
 <h3>04 · Fake Review Detector</h3>
 <p><strong>Machine learning &amp; natural language processing</strong></p>
-<p>A project exploring how text analysis and machine learning can help identify potentially deceptive online reviews.</p>
-<p><strong>Highlights:</strong> Text-based features; classification workflow; web interface.</p>
-<p><strong>Stack:</strong> Python · NLP · Machine Learning</p>
-<a href="https://github.com/MuhammadArham27/Fake-Review-Detector-Resource--AI"><img src="https://img.shields.io/badge/View%20repository-DB2777?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View repository" /></a>
+<p>A text classification application exploring potentially deceptive online reviews.</p>
+<p><strong>Highlights:</strong> Review vectorization; classification API; browser-based review form.</p>
+<p><strong>Stack:</strong> Python · Flask · Scikit-learn · NLP</p>
+<a href="https://github.com/MuhammadArham27/Fake-Review-Detector-Resource--AI"><img src="assets/badges/project-04.svg" alt="View Fake Review Detector repository" /></a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3>05 · JARVIS AI</h3>
-<p><strong>Personal desktop assistant</strong></p>
-<p>An experimental desktop assistant combining conversational AI, speech recognition, voice responses and desktop automation.</p>
-<p><strong>Highlights:</strong> Voice interaction; application launching; persistent memory.</p>
-<p><strong>Stack:</strong> Python · Electron · AI</p>
-<a href="https://github.com/MuhammadArham27?tab=repositories"><img src="https://img.shields.io/badge/Explore%20portfolio-0891B2?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore portfolio" /></a>
+<h3>05 · SONIQ AI</h3>
+<p><strong>AI-powered music platform</strong></p>
+<p>A music streaming application that explores personalized listening experiences with AI-powered discovery.</p>
+<p><strong>Highlights:</strong> Music discovery; recommendation features; streaming interface.</p>
+<p><strong>Focus:</strong> AI-assisted application development</p>
+<a href="https://github.com/MuhammadArham27/SONIQ-AI"><img src="assets/badges/project-05.svg" alt="View SONIQ AI repository" /></a>
 </td>
 <td width="50%" valign="top">
-<h3>06 · Daily Planner &amp; Pomodoro Timer</h3>
+<h3>06 · USB Sentinel</h3>
+<p><strong>USB malware detection &amp; threat management</strong></p>
+<p>A defensive security platform for removable storage inspection and controlled threat isolation.</p>
+<p><strong>Highlights:</strong> USB detection; ClamAV scans; SHA-256 hashing; quarantine and restoration; security reports.</p>
+<p><strong>Stack:</strong> Python · ClamAV · SHA-256 · JavaScript</p>
+<a href="https://github.com/MuhammadArham27/USB-Malware"><img src="assets/badges/project-06.svg" alt="View USB Sentinel repository" /></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>07 · Wearable HealthGuard</h3>
+<p><strong>Wearable health monitoring</strong></p>
+<p>A healthcare technology project designed to monitor vital health parameters and surface potential abnormalities.</p>
+<p><strong>Highlights:</strong> Health monitoring; alert workflows; wearable technology exploration.</p>
+<p><strong>Focus:</strong> Health monitoring · Wearable technology</p>
+<a href="https://github.com/MuhammadArham27/Wearable---HealthGuard"><img src="assets/badges/project-07.svg" alt="View Wearable HealthGuard repository" /></a>
+</td>
+<td width="50%" valign="top">
+<h3>08 · Automatic Number Plate Recognition</h3>
+<p><strong>Computer vision &amp; optical character recognition</strong></p>
+<p>A vehicle number plate recognition project combining image processing, text extraction and a dashboard.</p>
+<p><strong>Highlights:</strong> Plate recognition; OCR integration; application-facing API.</p>
+<p><strong>Stack:</strong> Python · OpenCV · Tesseract OCR · FastAPI</p>
+<a href="https://github.com/MuhammadArham27/License-Plate-"><img src="assets/badges/project-08.svg" alt="View Automatic Number Plate Recognition repository" /></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" colspan="2">
+<h3>09 · Daily Planner &amp; Pomodoro Timer</h3>
 <p><strong>Productivity &amp; focus application</strong></p>
-<p>A browser-based application that combines daily task management with focused work sessions and scheduled breaks.</p>
-<p><strong>Highlights:</strong> Task planning; interactive timer; responsive web interface.</p>
+<p>A browser-based tool that combines task planning with timed focus sessions and breaks.</p>
+<p><strong>Highlights:</strong> Task creation; 25-minute focus timer; break countdown; interactive interface.</p>
 <p><strong>Stack:</strong> HTML · CSS · JavaScript</p>
-<a href="https://github.com/MuhammadArham27/Daily-Planner-and-Pomodoro-Timer"><img src="https://img.shields.io/badge/View%20repository-059669?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View repository" /></a>
+<a href="https://github.com/MuhammadArham27/Daily-Planner-and-Pomodoro-Timer"><img src="assets/badges/project-09.svg" alt="View Daily Planner &amp; Pomodoro Timer repository" /></a>
 </td>
 </tr>
 </table>
-
-<details>
-<summary><strong>Additional projects &amp; experiments</strong></summary>
-
-- **Music Recommendation System** — Explores content-based recommendation using TF-IDF and cosine similarity.
-- **Audio Transcription & Summarization** — A Flask application exploring meeting audio transcription and structured summaries.
-- **Programming practice** — Java and Python problem solving, data structures and algorithm exercises.
-
-</details>
-
-<div align="center">
-<a href="https://github.com/MuhammadArham27?tab=repositories"><img src="https://img.shields.io/badge/Discover%20all%20my%20repositories-7C3AED?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Discover all my repositories" /></a>
-</div>
 
 ---
 
 ## All my repositories
 
-My public repository directory brings together original projects, experiments, learning resources and forked repositories. The selected projects above highlight the work most relevant to my career interests.
+A curated directory of the nine projects featured in this portfolio.
 
-<!-- REPOSITORIES:START -->
-| Repository | Focus | Type |
+| Repository | Area | Project focus |
 | :--- | :--- | :--- |
-| [HireTrust](https://github.com/MuhammadArham27/HireTrust) | Interview verification and proctoring | Original project |
-| [babbafly-ml-system](https://github.com/MuhammadArham27/babbafly-ml-system) | Machine learning and product analytics | Original project |
-| [shieldscan](https://github.com/MuhammadArham27/shieldscan) | URL risk analysis and cybersecurity awareness | Original project |
-| [Fake-Review-Detector-Resource--AI](https://github.com/MuhammadArham27/Fake-Review-Detector-Resource--AI) | Review analysis and NLP | Original project |
-| [Daily-Planner-and-Pomodoro-Timer](https://github.com/MuhammadArham27/Daily-Planner-and-Pomodoro-Timer) | Productivity and web development | Original project |
-| [Clock](https://github.com/MuhammadArham27/Clock) | HTML canvas clock | Fork |
-| [MuhammadArham27](https://github.com/MuhammadArham27/MuhammadArham27) | GitHub profile documentation | Profile |
-
-*Initial verified directory. The optional repository-sync workflow populates the complete public repository list, including any additional projects.*
-<!-- REPOSITORIES:END -->
-
-<div align="center">
-<a href="https://github.com/MuhammadArham27?tab=repositories"><img src="https://img.shields.io/badge/Browse%20all%20public%20repositories-DB2777?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Browse all public repositories" /></a>
-</div>
+| [HireTrust](https://github.com/MuhammadArham27/HireTrust) | AI & recruitment | AI-assisted interview verification & proctoring |
+| [BabbaFly ML System](https://github.com/MuhammadArham27/babbafly-ml-system) | Machine learning | Machine learning for product analytics |
+| [ShieldScan](https://github.com/MuhammadArham27/shieldscan) | Cybersecurity | URL risk analysis & cybersecurity awareness |
+| [Fake Review Detector](https://github.com/MuhammadArham27/Fake-Review-Detector-Resource--AI) | AI & NLP | Machine learning & natural language processing |
+| [SONIQ AI](https://github.com/MuhammadArham27/SONIQ-AI) | AI & entertainment | AI-powered music platform |
+| [USB Sentinel](https://github.com/MuhammadArham27/USB-Malware) | Defensive cybersecurity | USB malware detection & threat management |
+| [Wearable HealthGuard](https://github.com/MuhammadArham27/Wearable---HealthGuard) | Health technology | Wearable health monitoring |
+| [Automatic Number Plate Recognition](https://github.com/MuhammadArham27/License-Plate-) | Computer vision | Computer vision & optical character recognition |
+| [Daily Planner & Pomodoro Timer](https://github.com/MuhammadArham27/Daily-Planner-and-Pomodoro-Timer) | Web development | Productivity & focus application |
 
 ---
 
@@ -150,25 +164,25 @@ My public repository directory brings together original projects, experiments, l
 ### Programming languages
 
 <div align="center">
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Java-E76F00?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white" alt="Java" /> <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&amp;logo=c&amp;logoColor=white" alt="C" /> <img src="https://img.shields.io/badge/JavaScript-B45309?style=for-the-badge&amp;logo=javascript&amp;logoColor=white" alt="JavaScript" />
+<img src="assets/badges/badge-12.svg" alt="Python" /> <img src="assets/badges/badge-13.svg" alt="Java" /> <img src="assets/badges/badge-14.svg" alt="C" /> <img src="assets/badges/badge-15.svg" alt="JavaScript" />
 </div>
 
 ### AI, machine learning & data
 
 <div align="center">
-<img src="https://img.shields.io/badge/Scikit--learn-EA580C?style=for-the-badge&amp;logo=scikitlearn&amp;logoColor=white" alt="Scikit-learn" /> <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&amp;logo=pandas&amp;logoColor=white" alt="Pandas" /> <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&amp;logo=numpy&amp;logoColor=white" alt="NumPy" /> <img src="https://img.shields.io/badge/NLP-9333EA?style=for-the-badge" alt="NLP" /> <img src="https://img.shields.io/badge/Groq%20API-DC2626?style=for-the-badge" alt="Groq API" />
+<img src="assets/badges/badge-16.svg" alt="Scikit-learn" /> <img src="assets/badges/badge-17.svg" alt="Pandas" /> <img src="assets/badges/badge-18.svg" alt="NumPy" /> <img src="assets/badges/badge-19.svg" alt="NLP" /> <img src="assets/badges/badge-20.svg" alt="Groq API" />
 </div>
 
 ### Backend & web development
 
 <div align="center">
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/Flask-374151?style=for-the-badge&amp;logo=flask&amp;logoColor=white" alt="Flask" /> <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js" /> <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&amp;logo=css&amp;logoColor=white" alt="CSS3" /> <img src="https://img.shields.io/badge/WebRTC-4F46E5?style=for-the-badge&amp;logo=webrtc&amp;logoColor=white" alt="WebRTC" />
+<img src="assets/badges/badge-21.svg" alt="FastAPI" /> <img src="assets/badges/badge-22.svg" alt="Flask" /> <img src="assets/badges/badge-23.svg" alt="Node.js" /> <img src="assets/badges/badge-24.svg" alt="HTML5" /> <img src="assets/badges/badge-25.svg" alt="CSS3" /> <img src="assets/badges/badge-26.svg" alt="WebRTC" />
 </div>
 
 ### Databases, tools & platforms
 
 <div align="center">
-<img src="https://img.shields.io/badge/MongoDB-15803D?style=for-the-badge&amp;logo=mongodb&amp;logoColor=white" alt="MongoDB" /> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git" /> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /> <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge" alt="VS Code" /> <img src="https://img.shields.io/badge/Electron-0E7490?style=for-the-badge&amp;logo=electron&amp;logoColor=white" alt="Electron" />
+<img src="assets/badges/badge-27.svg" alt="MongoDB" /> <img src="assets/badges/badge-28.svg" alt="Git" /> <img src="assets/badges/badge-29.svg" alt="GitHub" /> <img src="assets/badges/badge-30.svg" alt="VS Code" />
 </div>
 
 ## How I approach projects
@@ -222,37 +236,29 @@ Final-year student
 | Infosys Springboard | Generative AI learning modules |
 
 <div align="center">
-<img src="https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&amp;logo=salesforce&amp;logoColor=white" alt="Salesforce" /> <img src="https://img.shields.io/badge/Python%20Essentials-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python Essentials" /> <img src="https://img.shields.io/badge/Generative%20AI-9333EA?style=for-the-badge" alt="Generative AI" /> <img src="https://img.shields.io/badge/Continuous%20Learning-EA580C?style=for-the-badge" alt="Continuous Learning" />
+<img src="assets/badges/badge-32.svg" alt="Salesforce" /> <img src="assets/badges/badge-33.svg" alt="Python Essentials" /> <img src="assets/badges/badge-34.svg" alt="Generative AI" /> <img src="assets/badges/badge-35.svg" alt="Continuous Learning" />
 </div>
 
 ---
 
 ## GitHub activity
 
+Follow my progress directly on GitHub, where my contribution calendar and repository activity are updated automatically.
+
 <div align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=MuhammadArham27&amp;show_icons=true&amp;hide_rank=true&amp;hide_border=true&amp;theme=radical&amp;bg_color=151128&amp;title_color=C084FC&amp;icon_color=FB7185&amp;text_color=E2E8F0" alt="GitHub statistics" />
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MuhammadArham27&amp;layout=compact&amp;hide_border=true&amp;theme=radical&amp;bg_color=151128&amp;title_color=FB923C&amp;text_color=E2E8F0" alt="Repository language distribution" />
-
-<img width="72%" src="https://streak-stats.demolab.com?user=MuhammadArham27&amp;theme=radical&amp;hide_border=true&amp;background=151128&amp;ring=A855F7&amp;fire=FB923C&amp;currStreakLabel=F472B6" alt="GitHub contribution streak" />
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=MuhammadArham27&amp;bg_color=151128&amp;color=C084FC&amp;line=FB7185&amp;point=FB923C&amp;area=true&amp;hide_border=true&amp;custom_title=My%20GitHub%20Journey" alt="GitHub contribution activity graph" />
-
+<a href="https://github.com/MuhammadArham27#contribution-activity"><img src="assets/badges/badge-36.svg" alt="Contribution activity" /></a>
+<a href="https://github.com/MuhammadArham27?tab=repositories"><img src="assets/badges/badge-37.svg" alt="Public repositories" /></a>
+<a href="https://github.com/MuhammadArham27?tab=overview"><img src="assets/badges/badge-38.svg" alt="GitHub overview" /></a>
 </div>
 
-<details>
-<summary><strong>Animated contribution calendar</strong></summary>
-
-<img width="100%" src="https://raw.githubusercontent.com/MuhammadArham27/MuhammadArham27/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution snake (requires the existing GitHub Actions workflow)" />
-
-</details>
+<!-- Optional contribution snake: verify its generated SVG before embedding. -->
 
 ## Career interests
 
 I am open to **internships, graduate roles and entry-level software development opportunities** where I can apply my skills and continue growing.
 
 <div align="center">
-<img src="https://img.shields.io/badge/AI%20%2F%20ML-7C3AED?style=for-the-badge" alt="AI / ML" /> <img src="https://img.shields.io/badge/Python%20Development-2563EB?style=for-the-badge" alt="Python Development" /> <img src="https://img.shields.io/badge/Backend%20Development-DB2777?style=for-the-badge" alt="Backend Development" /> <img src="https://img.shields.io/badge/Software%20Engineering-059669?style=for-the-badge" alt="Software Engineering" />
+<img src="assets/badges/badge-39.svg" alt="AI / ML" /> <img src="assets/badges/badge-40.svg" alt="Python Development" /> <img src="assets/badges/badge-41.svg" alt="Backend Development" /> <img src="assets/badges/badge-42.svg" alt="Software Engineering" />
 </div>
 
 I would welcome opportunities to work on practical software, collaborate with a team, learn from feedback and contribute to meaningful projects.
@@ -263,12 +269,11 @@ If you are a recruiter, developer or fellow learner, feel free to explore my wor
 
 <div align="center">
 
- <a href="https://github.com/MuhammadArham27"><img src="https://img.shields.io/badge/GitHub%20%40MuhammadArham27-7C3AED?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub @MuhammadArham27" /></a> <a href="https://github.com/MuhammadArham27?tab=repositories"><img src="https://img.shields.io/badge/Repositories-DB2777?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositories" /></a>
+ <a href="https://github.com/MuhammadArham27"><img src="assets/badges/badge-43.svg" alt="GitHub @MuhammadArham27" /></a> <a href="https://github.com/MuhammadArham27?tab=repositories"><img src="assets/badges/badge-44.svg" alt="Repositories" /></a>
 
-<img src="https://komarev.com/ghpvc/?username=MuhammadArham27&amp;label=Profile%20views&amp;color=7c3aed&amp;style=flat-square" alt="Profile views counter" />
 
 **Learn with curiosity. Build with purpose. Grow with consistency.**
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:EA580C,40:DB2777,75:7C3AED,100:312E81&amp;height=110&amp;section=footer" alt="Decorative multicolor footer" />
+
 
 </div>
