@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="assets/profile-banner.gif" alt="Mohammad Arham — aspiring AI/ML engineer and software developer" />
+<img width="100%" src="assets/profile-banner.gif" alt="Mohammad Arham Waqar Ahmed — aspiring AI/ML engineer and software developer" />
 
 # Mohammad Arham
 
