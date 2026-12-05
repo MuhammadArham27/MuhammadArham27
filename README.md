@@ -2,7 +2,7 @@
 
 <img width="100%" src="assets/profile-banner.gif" alt="Mohammad Arham Waqar Ahmed — aspiring AI/ML engineer and software developer" />
 
-# Mohammad Arham
+# Mohammad Arham  Waqar Ahmed
 
 **Computer Science & Engineering | Open to entry-level opportunities**
 
@@ -19,7 +19,7 @@
 
 ## About me
 
-Hi! I'm **Mohammad Arham**, a final-year Computer Science and Engineering student at **CMR College of Engineering and Technology, Hyderabad**. I'm passionate about artificial intelligence, machine learning and software development, and enjoy turning concepts into working applications.
+Hi! I'm **Mohammad Arham Waqar Ahmed**, a final-year Computer Science and Engineering student at **CMR College of Engineering and Technology, Hyderabad**. I'm passionate about artificial intelligence, machine learning and software development, and enjoy turning concepts into working applications.
 
 I believe the best way to understand technology is to build with it. My portfolio brings together projects in interview technology, product analytics, defensive cybersecurity, natural language processing, computer vision, wearable health monitoring, AI-powered entertainment and web development. These projects have helped me explore the entire development process, from understanding a problem to integrating models, building APIs and designing usable interfaces.
 
@@ -28,7 +28,7 @@ As a fresher, I'm looking forward to contributing to a development team, learnin
 ```python
 class AspiringDeveloper:
     def __init__(self):
-        self.name = "Mohammad Arham"
+        self.name = "Mohammad Arham Waqar Ahmed"
         self.education = "Computer Science and Engineering"
         self.languages = ["Python", "Java", "C", "JavaScript"]
         self.interests = ["AI/ML", "Backend Development", "Software Engineering"]
