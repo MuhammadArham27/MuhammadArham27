@@ -159,31 +159,6 @@ A curated directory of the nine projects featured in this portfolio.
 
 ---
 
-## Technical toolkit
-
-### Programming languages
-
-<div align="center">
-<img src="assets/badges/badge-12.svg" alt="Python" /> <img src="assets/badges/badge-13.svg" alt="Java" /> <img src="assets/badges/badge-14.svg" alt="C" /> <img src="assets/badges/badge-15.svg" alt="JavaScript" />
-</div>
-
-### AI, machine learning & data
-
-<div align="center">
-<img src="assets/badges/badge-16.svg" alt="Scikit-learn" /> <img src="assets/badges/badge-17.svg" alt="Pandas" /> <img src="assets/badges/badge-18.svg" alt="NumPy" /> <img src="assets/badges/badge-19.svg" alt="NLP" /> <img src="assets/badges/badge-20.svg" alt="Groq API" />
-</div>
-
-### Backend & web development
-
-<div align="center">
-<img src="assets/badges/badge-21.svg" alt="FastAPI" /> <img src="assets/badges/badge-22.svg" alt="Flask" /> <img src="assets/badges/badge-23.svg" alt="Node.js" /> <img src="assets/badges/badge-24.svg" alt="HTML5" /> <img src="assets/badges/badge-25.svg" alt="CSS3" /> <img src="assets/badges/badge-26.svg" alt="WebRTC" />
-</div>
-
-### Databases, tools & platforms
-
-<div align="center">
-<img src="assets/badges/badge-27.svg" alt="MongoDB" /> <img src="assets/badges/badge-28.svg" alt="Git" /> <img src="assets/badges/badge-29.svg" alt="GitHub" /> <img src="assets/badges/badge-30.svg" alt="VS Code" />
-</div>
 
 ## How I approach projects
 
@@ -203,41 +178,6 @@ flowchart LR
 
 I aim to understand the problem before choosing a technology, start with a working prototype, and improve it through testing and feedback. I use documentation to make projects easier to understand and revisit.
 
-## Currently learning & exploring
-
-| Learning area | Current focus |
-| :--- | :--- |
-| **Machine learning** | Preprocessing, feature engineering, model evaluation and practical deployment. |
-| **Generative AI** | LLM integration, prompt design, retrieval-augmented generation and agent workflows. |
-| **Data structures & algorithms** | Java and Python problem solving, time complexity and algorithmic thinking. |
-| **Backend engineering** | REST API design, database integration, authentication and testing. |
-| **Software quality** | Improving documentation, security awareness, debugging and maintainability. |
-
-## Education & achievements
-
-🎓 **Computer Science and Engineering**  
-CMR College of Engineering and Technology, Hyderabad  
-Final-year student
-
-### Achievements
-
-| Recognition | Details |
-| :--- | :--- |
-| 🏆 Inter-college B2B competition | Top 4 among 300+ teams |
-| 🥇 Crack IDSA DSA Quiz | Certificate of Excellence |
-
-### Certifications & professional learning
-
-| Organization | Certification / learning program |
-| :--- | :--- |
-| Salesforce | Agentforce Specialist |
-| NASSCOM FutureSkills | YUVA for AI |
-| Cisco Networking Academy | Python Essentials 2 |
-| Infosys Springboard | Generative AI learning modules |
-
-<div align="center">
-<img src="assets/badges/badge-32.svg" alt="Salesforce" /> <img src="assets/badges/badge-33.svg" alt="Python Essentials" /> <img src="assets/badges/badge-34.svg" alt="Generative AI" /> <img src="assets/badges/badge-35.svg" alt="Continuous Learning" />
-</div>
 
 ---
 
@@ -253,15 +193,6 @@ Follow my progress directly on GitHub, where my contribution calendar and reposi
 
 <!-- Optional contribution snake: verify its generated SVG before embedding. -->
 
-## Career interests
-
-I am open to **internships, graduate roles and entry-level software development opportunities** where I can apply my skills and continue growing.
-
-<div align="center">
-<img src="assets/badges/badge-39.svg" alt="AI / ML" /> <img src="assets/badges/badge-40.svg" alt="Python Development" /> <img src="assets/badges/badge-41.svg" alt="Backend Development" /> <img src="assets/badges/badge-42.svg" alt="Software Engineering" />
-</div>
-
-I would welcome opportunities to work on practical software, collaborate with a team, learn from feedback and contribute to meaningful projects.
 
 ## Let's connect
 
