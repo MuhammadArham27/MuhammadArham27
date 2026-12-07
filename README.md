@@ -76,6 +76,36 @@ Ten selected repositories showcasing my practical learning across AI assistants,
 <a href="https://github.com/MuhammadArham27/JARVIS-NEXUS"><img src="https://img.shields.io/badge/Explore%20JARVIS%20NEXUS-0369A1?style=for-the-badge&amp;logoColor=white&amp;logo=github" alt="Explore JARVIS NEXUS" /></a>
 </td>
 </tr>
+    <tr>
+<td colspan="2" valign="top">
+
+<h3>11 · Indhan Viksepaka</h3>
+
+<p><strong>Intelligent Fuel Monitoring &amp; Safety System</strong></p>
+
+<p>An Arduino-based engineering prototype integrating real-time weight measurement, sensor processing, LCD visualization and GSM-based SMS notifications.</p>
+
+<p><strong>Highlights:</strong> Load cell integration, sensor calibration, real-time monitoring and remote SMS notifications.</p>
+
+<p>
+<img src="https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white" />
+<img src="https://img.shields.io/badge/Embedded_C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+<img src="https://img.shields.io/badge/HX711-7C3AED?style=for-the-badge" />
+<img src="https://img.shields.io/badge/GSM-15803D?style=for-the-badge" />
+<img src="https://img.shields.io/badge/SIM800L-DC2626?style=for-the-badge" />
+<img src="https://img.shields.io/badge/I2C-2563EB?style=for-the-badge" />
+<img src="https://img.shields.io/badge/LCD-D97706?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Load_Cell-475569?style=for-the-badge" />
+</p>
+
+<p><em>Collaborative engineering prototype.</em></p>
+
+<a href="https://github.com/PENDHOTAPOORNITHA/Indhan-Viksepaka">
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <h3>02 · HireTrust</h3>
