@@ -267,12 +267,12 @@ Follow my progress directly on GitHub, where my contribution calendar and reposi
 
 <div align="center">
 
-<a href="https://github.com/MuhammadArham27"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=MuhammadArham27&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;rank_icon=github" alt="GitHub activity statistics" /></a>
-<a href="https://github.com/MuhammadArham27?tab=repositories"><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MuhammadArham27&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Most-used repository languages" /></a>
+<a href="https://github.com/MuhammadArham27"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=MuhammadArham27&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;rank_icon=github"  /></a>
+<a href="https://github.com/MuhammadArham27?tab=repositories"><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MuhammadArham27&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" /></a>
 
 <a href="https://github.com/MuhammadArham27#contribution-activity"><img width="80%" src="https://streak-stats.demolab.com?user=MuhammadArham27&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub contribution streak" /></a>
 
-<a href="https://github.com/MuhammadArham27#contribution-activity"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=MuhammadArham27&amp;theme=tokyo-night&amp;hide_border=true" alt="Contribution activity graph" /></a>
+<a href="https://github.com/MuhammadArham27#contribution-activity"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=MuhammadArham27&amp;theme=tokyo-night&amp;hide_border=true" /></a>
 
 </div>
 
